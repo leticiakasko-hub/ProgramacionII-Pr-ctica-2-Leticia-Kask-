@@ -1,3 +1,5 @@
+package proyectodeprogramacion;
+
 public class CamionAutonomo extends Vehiculo {
 
     public CamionAutonomo(String id) {

@@ -1,3 +1,5 @@
+package proyectodeprogramacion;
+
 import java.util.ArrayList;
 
 public class CentroControl {

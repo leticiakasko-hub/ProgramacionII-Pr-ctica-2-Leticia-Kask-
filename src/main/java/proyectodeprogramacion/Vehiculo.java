@@ -1,3 +1,5 @@
+package proyectodeprogramacion;
+
 public abstract class Vehiculo {
     private String id;
     

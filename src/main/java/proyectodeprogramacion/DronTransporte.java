@@ -1,3 +1,5 @@
+package proyectodeprogramacion;
+
 public class DronTransporte extends Vehiculo implements IConectable {
 
     public DronTransporte(String id) {
