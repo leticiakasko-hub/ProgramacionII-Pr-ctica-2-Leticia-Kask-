@@ -8,6 +8,6 @@ public class CamionAutonomo extends Vehiculo {
 
     @Override
     public void patronMovimiento() {
-        System.out.println("El camión se mueve por carretera.");
+        System.out.println("El camion se mueve por carretera.");
     }
 }
